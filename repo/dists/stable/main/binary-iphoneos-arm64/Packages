@@ -1,6 +1,6 @@
 Package: com.ios.iosauto
 Name: IOSAuto
-Version: 1.0.50
+Version: 1.0.60
 Architecture: iphoneos-arm64
 Section: Development
 Maintainer: Local source reconstruction
@@ -16,9 +16,9 @@ Description: iOS automation with scripts and a Web IDE
  .
  Requires iOS 15 or later and the dependencies listed for this package.
  Feature availability can vary with the device and system environment.
-Filename: pool/main/i/com.ios.iosauto_1.0.50_iphoneos-arm64.deb
-Size: 7130588
-SHA256: 9c74301824cd91b1d5df19c23d5c2e51230fe5e81661ef3c3ccd1502d8c0a54d
+Filename: pool/main/i/com.ios.iosauto_1.0.60_iphoneos-arm64.deb
+Size: 7141270
+SHA256: b9e85a304efb9d2cc6d4c2402c27073ca21fe4540d7e6e0d06c0c8ad8a7c71eb
 
 Package: com.ios.iosfake
 Name: IOSFake
