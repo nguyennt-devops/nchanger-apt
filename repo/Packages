@@ -56,14 +56,14 @@ SHA256: a60a50be51263b53ff533a91b5a50c80b7337e6bdc39f29dd38fd9c79e446863
 
 Package: expressvpn-control
 Name: expressvpn-control
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm64
 Description: Localhost region selection and IP rotation for ExpressVPN.
  Requires ExpressVPN 13.0.5 (163020) running. API pauses when the app is suspended or terminated.
 Maintainer: NguyenNT
 Section: Tweaks
 Depends: firmware (>= 15.5), ldid, mobilesubstrate | ellekit
-Filename: pool/main/i/expressvpn-control_1.0.0_iphoneos-arm64.deb
-Size: 21982
-SHA256: 2c1e7da6f32bb2bf1141f48da0705f24d34e9810f60969d01340c93db72106b1
+Filename: pool/main/i/expressvpn-control_1.0.1_iphoneos-arm64.deb
+Size: 21064
+SHA256: 4ad0e0427de7de5c26c4210afa53df4388fbe401ba33305529a7d69ed9632606
 

@@ -6,14 +6,14 @@ Codename: stable
 Architectures: iphoneos-arm64
 Components: main
 Description: IOS Service APT repository
-Date: Wed, 02 Dec 2026 16:48:19 +0000
+Date: Wed, 02 Dec 2026 16:57:10 +0000
 MD5Sum:
- 4b44daae31287a7c0b15a2741d47a4f2 3006 Packages
- 13fedda3f8f63acbdd157cf2882f046b 1389 Packages.gz
- c525324360a0c15205eae92516b3b54a 1506 Packages.bz2
- bfc5b43e69f24e6bfb3875688362e6df 1476 Packages.xz
+ 2e1dc38dec56ace37d50965d1156ab9a 3006 Packages
+ 59c37ad6b0560398adcf92d51b77cd0a 1383 Packages.gz
+ 65e09b21f4b5dd16d3b0ed31bb300759 1501 Packages.bz2
+ ff893adb1b700bd0aef5f17f6152164b 1468 Packages.xz
 SHA256:
- b36ffac700469fcf21a64c14151ca2b5bf312e9ea03a1b515742a516e80d15e4 3006 Packages
- 4f41fcee0a9043964a8e599afc431e23dba2463b2f7a3dde82e0271222e8d5ac 1389 Packages.gz
- 0cd34fdb2e4ef6c70bd2e37e42c60c0076dbc45fea9a9c805d5cde58f26f08fc 1506 Packages.bz2
- 8b3f983410ecc275901ee35a1c7a19f51a888460e999ef665282ca3f14f0dbf9 1476 Packages.xz
+ 2ccdac37cf289d59f95436a78f38633c1cfafd666ece3679ab9e4dfb2fce64ac 3006 Packages
+ d9c896fb697310eb444e63f7e08cacd8ff8454ddb5826dcdd83609c8f3dcb2ac 1383 Packages.gz
+ 4fa16b3038bed38d95de957d316c933a43bd51e35f464f088c63ba465303824f 1501 Packages.bz2
+ b8070f5fbcc53779d171690161140525f7dc2f4c4cfb35ce6994e95afe58da77 1468 Packages.xz
