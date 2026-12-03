@@ -37,14 +37,14 @@ SHA256: 9f566781cc66d464ad254550200a93cef978506a2a5b7f3739d8161b2f4c31a4
 
 Package: expressvpn-control
 Name: expressvpn-control
-Version: 1.0.3
+Version: 1.1.0
 Architecture: iphoneos-arm64
-Description: Localhost region selection and IP rotation for ExpressVPN.
- Requires ExpressVPN 13.0.5 (163020) running. API pauses when the app is suspended or terminated.
+Description: Localhost VPN control with an ExpressVPN session background helper.
+ Requires ExpressVPN 13.0.5 (163020), arm64 iOS 16.7.16. Open the app once; API remains available in background until app process exits.
 Maintainer: NguyenNT
 Section: Tweaks
-Depends: firmware (>= 15.5), ldid, mobilesubstrate | ellekit
-Filename: pool/main/i/expressvpn-control_1.0.3_iphoneos-arm64.deb
-Size: 22536
-SHA256: e4b780893f2f3508233c57e0d9d097227334f2c5a00d19d228293ff2541e8d36
+Depends: firmware (>= 16.0), firmware (<< 17.0), ldid, coreutils, mobilesubstrate | ellekit
+Filename: pool/main/i/expressvpn-control_1.1.0_iphoneos-arm64.deb
+Size: 27466
+SHA256: 89a83e5ec1dfb7ef15b211b15684890a4701bdc4fa1fe4b4b2e49c7e12d9f489
 
