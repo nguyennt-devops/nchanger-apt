@@ -1,21 +1,23 @@
-NordVPN Remote 1.0.3 (rootless)
+NordVPN Remote 1.0.4 (rootless)
 
-1.0.3 optimizes direct server switching and foreground API stability:
-- Send one connect intent without a separate disconnect command.
-- Cache public countries for one hour and server lists for 30 seconds.
-- Poll every 0.5 seconds and reject confirmation of an old connected session.
-- Hide the verified deep-link spinner during API jobs; preserve native lifecycle.
-- Bound concurrent HTTP clients to four with a two-second header deadline.
-- Guard late work with job identity, deadline and atomic cancellation.
-- Enforce separate 60-second connect and 150-second whole-job deadlines.
-- Reject malformed catalogs and unsuccessful preference reads.
+1.0.4 prioritizes recommendations and preserves native retry/recovery:
+- Choose the first eligible fresh recommendation for country and protocol.
+- Exclude current and eight recent servers; remove uniform random selection.
+- Keep the verified single connect-to-domain path without a preliminary disconnect.
+- Do not fail solely because NetworkExtension was disconnected for five seconds.
+- Observe connections for up to 120 seconds, with a 210-second whole-job budget.
+- Observe the guarded native connection-error view separately from tunnel state.
+- Confirm the target for at least one second; report changedServer/connectionOutcome.
+- Hold job ownership during failure recovery; return recovery_required when cleanup
+  is unconfirmed, instead of accepting overlapping connection attempts.
+- Retain bounded concurrent HTTP handling and API-scoped spinner hiding.
 
-Local ARM64 build and 877 host policy checks passed. The exact payload was
-installed and completed two US switches to Sioux Falls and Wilmington in
-2.89 and 1.91 seconds. Request validation, failure recovery, busy gating and
-terminal snapshots passed. Health replied in 145 ms with a slow client open.
-These are bounded foreground observations, not long-term stability,
-uninterrupted traffic or public egress IP guarantees.
+ARM64 -Werror build and 907 host checks passed. Rebuilt payload bytes match the
+phone-tested binary. SG sg646 and US us14041 target changes were confirmed in
+3.76 and 3.26 seconds, including stable confirmation. Earlier controlled failure
+injection verified native cancellation and recovery in the preceding build.
+Recommendations are not proven identical to private UI ranking. No guarantee of
+zero failures, uninterrupted traffic, unique egress IP or long-term stability.
 
 Verified target: NordVPN 9.11.0 build 449, ARM64.
 Other app versions fail target guards. Other phones/iOS versions need verification.
@@ -27,9 +29,15 @@ GET http://127.0.0.1:47821/health
 GET http://127.0.0.1:47821/connect?country=US
 GET http://127.0.0.1:47821/status?id=<job-id>
 
-The API picks a catalog city uniformly, then a server in that city.
-Status includes city/cityId. NetworkExtension connected status must match
-the selected station. A new public egress IP is not guaranteed.
+Country metadata is cached for one hour; recommendations are fetched fresh.
+Status includes server, city/cityId, changedServer and connectionOutcome.
+NetworkExtension connected status must match the selected station.
+A new public egress IP is not guaranteed.
+
+On post-acceptance failure, poll through recovering. If failed with
+recoveryRequired=true, new connect requests return HTTP 409 recovery_required.
+Close/settle the NordVPN error screen and poll status to recheck recovery.
+Recovery creates no automatic VPN reconnect attempt.
 
 SECURITY: scoped passcode-only Keychain writes are changed to
 AfterFirstUnlockThisDeviceOnly. This reduces protection while locked and
