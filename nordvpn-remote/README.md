@@ -1,16 +1,21 @@
-NordVPN Remote 1.0.2 (rootless)
+NordVPN Remote 1.0.3 (rootless)
 
-1.0.2 improves foreground API job handling and failure diagnostics:
-- Socket I/O no longer blocks job state updates; accepted clients are bounded.
-- Late callbacks cannot overwrite terminal state or resurrect expired jobs.
-- Observe transient disconnects for five seconds without issuing retries.
-- Add a 150-second whole-job watchdog and reject ambiguous provider profiles.
-- Report catalog HTTP/network failures and bounded tunnel state transitions.
+1.0.3 optimizes direct server switching and foreground API stability:
+- Send one connect intent without a separate disconnect command.
+- Cache public countries for one hour and server lists for 30 seconds.
+- Poll every 0.5 seconds and reject confirmation of an old connected session.
+- Hide the verified deep-link spinner during API jobs; preserve native lifecycle.
+- Bound concurrent HTTP clients to four with a two-second header deadline.
+- Guard late work with job identity, deadline and atomic cancellation.
+- Enforce separate 60-second connect and 150-second whole-job deadlines.
+- Reject malformed catalogs and unsuccessful preference reads.
 
-Local ARM64 build and 870 host policy checks passed. The exact payload was
-installed and completed two consecutive US switches (McAllen, Ashburn) on
-the verified phone. This is bounded foreground verification, not a long-term
-stability or public egress IP guarantee.
+Local ARM64 build and 877 host policy checks passed. The exact payload was
+installed and completed two US switches to Sioux Falls and Wilmington in
+2.89 and 1.91 seconds. Request validation, failure recovery, busy gating and
+terminal snapshots passed. Health replied in 145 ms with a slow client open.
+These are bounded foreground observations, not long-term stability,
+uninterrupted traffic or public egress IP guarantees.
 
 Verified target: NordVPN 9.11.0 build 449, ARM64.
 Other app versions fail target guards. Other phones/iOS versions need verification.

@@ -36,11 +36,11 @@
     {
       "package": "store.nguyennt.nordvpnremote",
       "name": "NordVPN Remote",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "architecture": "iphoneos-arm64",
-      "file": "pool/main/n/store.nguyennt.nordvpnremote_1.0.2_iphoneos-arm64.deb",
-      "bytes": 37516,
-      "sha256": "f2db02f56e4f0fbabb6927bdb6b9ace1a3ed1c5a9bb487ec0b1b09d7a63ffbf3"
+      "file": "pool/main/n/store.nguyennt.nordvpnremote_1.0.3_iphoneos-arm64.deb",
+      "bytes": 43264,
+      "sha256": "385dc9c44f04aa066e3c0d15eb0b465b3be59ad835afe2752f14912b12132843"
     }
   ],
   "indexes": [
@@ -51,54 +51,54 @@
     },
     {
       "path": "Packages",
-      "sha256": "bf3aaa837335ff6f789177fcf9cbadaa5348ab7fa949ebc7de9370f538f330d3",
+      "sha256": "d933d7c4c7de67743db97752eedb7efd6e6b00966ebd53171b119ecef1cf6b58",
       "bytes": 2705
     },
     {
       "path": "Packages.gz",
-      "sha256": "35e4ea9411b36213317e32ca016b439b3c8017c2a72c6434852597f14c15319d",
-      "bytes": 1257
+      "sha256": "ced1feaaf38df8001ca311ed64eb575b4233765c91366ffbbb4f40b1021a721e",
+      "bytes": 1256
     },
     {
       "path": "Packages.bz2",
-      "sha256": "7d459a5d1b1306e7bdaf845c6e9c1ea87a36af1eff0fdbbc58aaf8e0c71f77ba",
-      "bytes": 1359
+      "sha256": "70b2d3bb9db49469e6471479912ad96aafb1a1b9cf2a9e9f18b903df63b62ad3",
+      "bytes": 1354
     },
     {
       "path": "Packages.xz",
-      "sha256": "aea42d2c33088530b5c43e04bfe9210a84dcd87319dc29c747b631bb770fbf5c",
+      "sha256": "231eea95c54c9792cbcedab902ca45bded73569e3c214aec42b9b94ad9023c85",
       "bytes": 1336
     },
     {
       "path": "dists/stable/main/binary-iphoneos-arm64/Packages",
-      "sha256": "bf3aaa837335ff6f789177fcf9cbadaa5348ab7fa949ebc7de9370f538f330d3",
+      "sha256": "d933d7c4c7de67743db97752eedb7efd6e6b00966ebd53171b119ecef1cf6b58",
       "bytes": 2705
     },
     {
       "path": "dists/stable/main/binary-iphoneos-arm64/Packages.gz",
-      "sha256": "35e4ea9411b36213317e32ca016b439b3c8017c2a72c6434852597f14c15319d",
-      "bytes": 1257
+      "sha256": "ced1feaaf38df8001ca311ed64eb575b4233765c91366ffbbb4f40b1021a721e",
+      "bytes": 1256
     },
     {
       "path": "dists/stable/main/binary-iphoneos-arm64/Packages.bz2",
-      "sha256": "7d459a5d1b1306e7bdaf845c6e9c1ea87a36af1eff0fdbbc58aaf8e0c71f77ba",
-      "bytes": 1359
+      "sha256": "70b2d3bb9db49469e6471479912ad96aafb1a1b9cf2a9e9f18b903df63b62ad3",
+      "bytes": 1354
     },
     {
       "path": "dists/stable/main/binary-iphoneos-arm64/Packages.xz",
-      "sha256": "aea42d2c33088530b5c43e04bfe9210a84dcd87319dc29c747b631bb770fbf5c",
+      "sha256": "231eea95c54c9792cbcedab902ca45bded73569e3c214aec42b9b94ad9023c85",
       "bytes": 1336
     },
     {
       "path": "Release",
-      "sha256": "f7511d3cdb37ce1493ab8e5339b598d09a011c50f0eb63a27ae9cdef0daebf87",
+      "sha256": "4f6d4bfda04ba8140e551215a556bd7debba264af39695075fd46f6afe00268d",
       "bytes": 754
     },
     {
       "path": "dists/stable/Release",
-      "sha256": "8e4715fe12956f1a987391fec57f6a89afe8d9e4fa79772a8d75e4975bdcadc6",
+      "sha256": "207b06697bfd97413cebbaf9a7c9d48c869b848688cd37bf9a66f37b4af57b17",
       "bytes": 970
     }
   ],
-  "generated_at": "2026-12-07T13:34:43.102097+00:00"
+  "generated_at": "2026-12-07T14:02:41.334378+00:00"
 }

@@ -1,13 +1,13 @@
 {
   "package": "store.nguyennt.nordvpnremote",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "architecture": "iphoneos-arm64",
-  "sha256": "f2db02f56e4f0fbabb6927bdb6b9ace1a3ed1c5a9bb487ec0b1b09d7a63ffbf3",
-  "bytes": 37516,
+  "sha256": "385dc9c44f04aa066e3c0d15eb0b465b3be59ad835afe2752f14912b12132843",
+  "bytes": 43264,
   "payload": [
     {
       "path": "var/jb/Library/MobileSubstrate/DynamicLibraries/NordVPNAccess.dylib",
-      "sha256": "fe38b9b071195d313814b403d13c2144198abe02a91ab422bf1baa2eda6df7da",
+      "sha256": "f401e3da7ec5b611f20558f7885266e1c1b6fcdf581591548a65a5a13b815a28",
       "mode": "0o644"
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "path": "var/jb/usr/share/doc/store.nguyennt.nordvpnremote/README.txt",
-      "sha256": "2121367781abcbdde571b5d95743e6e189e40c8b8f2ca5228bf3deb0ba6c05ad",
+      "sha256": "ab2f29b5456c70eb49a19c666b38d887402fd9db72d508618c2712c35cd0c204",
       "mode": "0o644"
     }
   ]
