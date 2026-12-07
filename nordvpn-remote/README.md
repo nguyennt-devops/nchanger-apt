@@ -1,4 +1,7 @@
-NordVPN Remote 1.0.0 (rootless)
+NordVPN Remote 1.0.1 (rootless)
+
+1.0.1 fixes missing parent directory entries in the Debian data archive.
+The tweak binary is unchanged from 1.0.0.
 
 Verified target: NordVPN 9.11.0 build 449, ARM64.
 Other app versions fail target guards. Other phones/iOS versions need verification.
