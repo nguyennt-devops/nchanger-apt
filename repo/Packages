@@ -49,7 +49,7 @@ SHA256: 46e0d760146b2409869566c2a353449c2d9088f15c02380b88274b548cf9f0d0
 
 Package: store.nguyennt.nordvpnremote
 Name: NordVPN Remote
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm64
 Section: Tweaks
 Maintainer: NguyenNT
@@ -60,7 +60,7 @@ Description: Foreground local VPN control for NordVPN 9.11.0 (449) ARM64
  compatibility fallbacks that reduce Keychain protection. No daemon.
  Requires an authenticated NordVPN account and an existing VPN profile.
 Homepage: https://github.com/nguyennt-devops/nchanger-apt
-Filename: pool/main/n/store.nguyennt.nordvpnremote_1.0.1_iphoneos-arm64.deb
-Size: 32916
-SHA256: 28a8e824e2042327a71c2796fb5861b4d6693dc225c8e88032419d646698ebc9
+Filename: pool/main/n/store.nguyennt.nordvpnremote_1.0.2_iphoneos-arm64.deb
+Size: 37516
+SHA256: f2db02f56e4f0fbabb6927bdb6b9ace1a3ed1c5a9bb487ec0b1b09d7a63ffbf3
 

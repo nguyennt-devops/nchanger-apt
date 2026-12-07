@@ -1,7 +1,16 @@
-NordVPN Remote 1.0.1 (rootless)
+NordVPN Remote 1.0.2 (rootless)
 
-1.0.1 fixes missing parent directory entries in the Debian data archive.
-The tweak binary is unchanged from 1.0.0.
+1.0.2 improves foreground API job handling and failure diagnostics:
+- Socket I/O no longer blocks job state updates; accepted clients are bounded.
+- Late callbacks cannot overwrite terminal state or resurrect expired jobs.
+- Observe transient disconnects for five seconds without issuing retries.
+- Add a 150-second whole-job watchdog and reject ambiguous provider profiles.
+- Report catalog HTTP/network failures and bounded tunnel state transitions.
+
+Local ARM64 build and 870 host policy checks passed. The exact payload was
+installed and completed two consecutive US switches (McAllen, Ashburn) on
+the verified phone. This is bounded foreground verification, not a long-term
+stability or public egress IP guarantee.
 
 Verified target: NordVPN 9.11.0 build 449, ARM64.
 Other app versions fail target guards. Other phones/iOS versions need verification.
