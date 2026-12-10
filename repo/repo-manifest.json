@@ -18,11 +18,11 @@
     {
       "package": "com.ios.iosfake",
       "name": "IOSFake",
-      "version": "0.1.350",
+      "version": "0.1.371",
       "architecture": "iphoneos-arm64",
-      "file": "pool/main/n/com.ios.iosfake_0.1.350_iphoneos-arm64.deb",
-      "bytes": 18246840,
-      "sha256": "d9f245c81ce55e267dad8a530d2577ca22d2c6bd62a2e49f248cb56bde2381bd"
+      "file": "pool/main/n/com.ios.iosfake_0.1.371_iphoneos-arm64.deb",
+      "bytes": 18250588,
+      "sha256": "5dbc747406cb9a3a3498acefef47c552e26a83c1e4075cc44ffa30d957def786"
     },
     {
       "package": "expressvpn-control",
@@ -51,52 +51,52 @@
     },
     {
       "path": "Packages",
-      "sha256": "2d446c71b49901b06a05065fa5860b5e4957605a93718feaa9c1032adcd0280a",
+      "sha256": "c9cd163379c97b34bde500abe3d108b3406b18bfb124ba097dcd4a3b7b2c9427",
       "bytes": 2711
     },
     {
       "path": "Packages.gz",
-      "sha256": "3c997d98487dc6da19718a40cc35f2358a8ba9209d3c6062784031f2307b5231",
-      "bytes": 1256
+      "sha256": "d6742309a20e325957fab1b993137cdbbe962a992525db1c141e2d89d7d9a189",
+      "bytes": 1260
     },
     {
       "path": "Packages.bz2",
-      "sha256": "4c9803cba23df8beae327e9c360f548e12b7f25aea76c6ff10d4c83ddbf15c9e",
-      "bytes": 1362
+      "sha256": "2886514f0af3ba69556fcce62e8f39be3eed025df8b941cb505d18ce667f4b8f",
+      "bytes": 1367
     },
     {
       "path": "Packages.xz",
-      "sha256": "a4ce4cb7617b14d6ff387507d2aabe9ca5354ee6037dee96dc64258a2f2e863f",
+      "sha256": "175f9810a0e2fcefc13370eb623483df2a75bbf3d023bd59d34de6064fab97d8",
       "bytes": 1336
     },
     {
       "path": "dists/stable/main/binary-iphoneos-arm64/Packages",
-      "sha256": "2d446c71b49901b06a05065fa5860b5e4957605a93718feaa9c1032adcd0280a",
+      "sha256": "c9cd163379c97b34bde500abe3d108b3406b18bfb124ba097dcd4a3b7b2c9427",
       "bytes": 2711
     },
     {
       "path": "dists/stable/main/binary-iphoneos-arm64/Packages.gz",
-      "sha256": "3c997d98487dc6da19718a40cc35f2358a8ba9209d3c6062784031f2307b5231",
-      "bytes": 1256
+      "sha256": "d6742309a20e325957fab1b993137cdbbe962a992525db1c141e2d89d7d9a189",
+      "bytes": 1260
     },
     {
       "path": "dists/stable/main/binary-iphoneos-arm64/Packages.bz2",
-      "sha256": "4c9803cba23df8beae327e9c360f548e12b7f25aea76c6ff10d4c83ddbf15c9e",
-      "bytes": 1362
+      "sha256": "2886514f0af3ba69556fcce62e8f39be3eed025df8b941cb505d18ce667f4b8f",
+      "bytes": 1367
     },
     {
       "path": "dists/stable/main/binary-iphoneos-arm64/Packages.xz",
-      "sha256": "a4ce4cb7617b14d6ff387507d2aabe9ca5354ee6037dee96dc64258a2f2e863f",
+      "sha256": "175f9810a0e2fcefc13370eb623483df2a75bbf3d023bd59d34de6064fab97d8",
       "bytes": 1336
     },
     {
       "path": "Release",
-      "sha256": "e5f65f856a50804d047ab67206baf3f8bbdebe057b9219fc536bd52e126e13a2",
+      "sha256": "3fe69b3dc2481e1ad7bf6c6804ca9fef300369d615dbf2e1911ef3f4c536660c",
       "bytes": 756
     },
     {
       "path": "dists/stable/Release",
-      "sha256": "a9962c488a7303f69077d2f18adb56166356f466e0f90bafb1eb6dc409da6e8f",
+      "sha256": "e118950f00a7231a2695f2d5ef0abe771fa4fe32bb377a9e4b955cca6198b38a",
       "bytes": 972
     }
   ],
