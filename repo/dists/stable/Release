@@ -6,14 +6,14 @@ Codename: stable
 Architectures: iphoneos-arm64
 Components: main
 Description: IOS Service APT repository
-Date: Fri, 18 Dec 2026 03:58:41 +0000
+Date: Fri, 18 Dec 2026 13:49:33 +0000
 MD5Sum:
- ccf9c4a76d65f42df575eaf73264b369 2711 main/binary-iphoneos-arm64/Packages
- 2db1a701192ae87482843b6d1d3601bc 1260 main/binary-iphoneos-arm64/Packages.gz
- 58782819d46bdd2b63cec76b19ad9c9a 1371 main/binary-iphoneos-arm64/Packages.bz2
- 21103145b9551fba29be54c8ef00841f 1336 main/binary-iphoneos-arm64/Packages.xz
+ 2dfbfade17edc98f90aec1a741a47790 2711 main/binary-iphoneos-arm64/Packages
+ 18fd10d399eff3cf18ca4d481460b4a3 1258 main/binary-iphoneos-arm64/Packages.gz
+ c45a73cb2ae1f96ed6210ae1da879672 1358 main/binary-iphoneos-arm64/Packages.bz2
+ bc7d76f00641b485a3488918802076ce 1336 main/binary-iphoneos-arm64/Packages.xz
 SHA256:
- c04020d0ff8659d4f18a626b073c6bfac63f950cef4c3a8ed59f09a3948d4dc7 2711 main/binary-iphoneos-arm64/Packages
- 534a7179b1a1330cb7d4fe428dca4e83872bf5464674d452b2ee7e9833b39943 1260 main/binary-iphoneos-arm64/Packages.gz
- b5bd1da3d298364ad9e707e726db34d2ffc794c3b8806edefad81c5615d3cc68 1371 main/binary-iphoneos-arm64/Packages.bz2
- 86859e8d135c1b106b19c45cfe256abaf1dc6d3821d5e6ce72585e7daf2c6f2c 1336 main/binary-iphoneos-arm64/Packages.xz
+ f93d0b2294492a5d749a807c898cf79546caf2ac6d8782709b00877fd8c86fea 2711 main/binary-iphoneos-arm64/Packages
+ 1ab9e287293e3e0fa79c0b43ddebc1bcc5fee81ef57ae6f4e7cb5058112f7556 1258 main/binary-iphoneos-arm64/Packages.gz
+ 3fa4dd94445aa1635d59f5deb6bb755bdd6b5d3aeb75e3c9d036eec0405c5649 1358 main/binary-iphoneos-arm64/Packages.bz2
+ a9268e87af45d46e832bc0aeafbe743a78a6815a76e6eba62d4de8a4d477ae5c 1336 main/binary-iphoneos-arm64/Packages.xz
